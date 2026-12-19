@@ -1,18 +1,12 @@
 import Profile from "@/components/Profile";
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
+import { links } from "@/lib/links";
 
 const profile = {
   name: "김개발",
   bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
   imageUrl: "/profile.png",
 };
-
-const links = [
-  { title: "🐙 깃허브", url: "https://github.com/gmini923lee" },
-  { title: "인스타", url: "https://www.instagram.com/" },
-  // TODO: 이메일 주소를 정하면 "mailto:주소" 형태로 채워 주세요.
-  { title: "이메일", url: "mailto:" },
-];
 
 export default function Home() {
   return (
@@ -25,13 +19,7 @@ export default function Home() {
       </div>
 
       <Profile name={profile.name} bio={profile.bio} imageUrl={profile.imageUrl} />
-      <ul className="mt-12 flex w-full flex-col gap-4">
-        {links.map((link) => (
-          <li key={link.title}>
-            <LinkCard title={link.title} url={link.url} />
-          </li>
-        ))}
-      </ul>
+      <LinkList links={links} />
     </main>
   );
 }
