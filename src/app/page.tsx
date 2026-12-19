@@ -3,7 +3,7 @@ import LinkList from "@/components/LinkList";
 import { links } from "@/lib/links";
 
 const profile = {
-  name: "김개발",
+  name: "이개발",
   bio: "풀스택 개발자 | 요즘에는 AI 개발에 관심이 많아요",
   imageUrl: "/profile.png",
 };
